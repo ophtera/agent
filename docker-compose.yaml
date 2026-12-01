@@ -1,0 +1,37 @@
+# Ophtera Clinic Local Agent — Docker Compose Deployment
+#
+# 1. Enroll once using the registration token from Ophtera (Organization -> Local Agents):
+#      docker compose run --rm agent register \
+#        --url https://api.ophtera.com \
+#        --token ophr_...
+#    (Or use the `docker run --rm -v ophtera-agent:/var/lib/ophtera-agent ...` command from the UI;
+#     both share the `ophtera-agent` volume below.)
+#
+# 2. Start the agent in the background:
+#      TZ=Europe/Zurich docker compose up -d
+
+services:
+  agent:
+    image: ghcr.io/ophtera/ophtera-agent:latest
+    container_name: ophtera-agent
+    restart: unless-stopped
+    init: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    environment:
+      # Instruments expect DICOM Modality Worklist dates/times in the clinic's local time zone.
+      TZ: ${TZ:-UTC}
+      RUST_LOG: ${RUST_LOG:-info}
+    ports:
+      - "11112:11112" # DICOM SCP (C-ECHO, C-FIND MWL/Q&R, C-STORE, Storage Commitment)
+      - "2575:2575"   # HL7v2 MLLP inbound listener
+    volumes:
+      - ophtera-agent:/var/lib/ophtera-agent
+      # Uncomment to mount an instrument export share for the File Listener connector:
+      # - /srv/instrument_exports:/mnt/instrument_exports
+
+volumes:
+  ophtera-agent:
+    name: ophtera-agent
