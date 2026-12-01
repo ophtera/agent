@@ -1,3 +1,45 @@
 {
-  "releases": []
+  "releases": [
+    {
+      "version": "0.0.99",
+      "released_on": "2026-12-01T09:24:43.319218+00:00",
+      "artifacts": [
+        {
+          "target_triple": "x86_64-unknown-linux-musl",
+          "download_url": "https://github.com/ophtera/agent/releases/download/v0.0.99/ophtera-agent-x86_64-unknown-linux-musl",
+          "size_bytes": 18777720,
+          "sha256": "b35282070950911fb0ab4a92be4a92a5383009a0567d39151da8901c896f8d0b",
+          "ed25519_signature": "p+reWGVy1ootmprMo1nRKCCmelmvazZvZjaXrKpjYelO0AhAE9c0zGg7VZPf7i6VdFQ1aNCrUOM+pBCEkVUDDQ=="
+        },
+        {
+          "target_triple": "aarch64-unknown-linux-musl",
+          "download_url": "https://github.com/ophtera/agent/releases/download/v0.0.99/ophtera-agent-aarch64-unknown-linux-musl",
+          "size_bytes": 17256864,
+          "sha256": "984e2d135f9d60b39e5e60ac02cfd3392619abd2f3e189ba5e28d7e999b52254",
+          "ed25519_signature": "ul8W5TwysT0OKWdy/wjsW6Mxp4D9l0cFEFTvTxSd95fGyzda9mb2PHyYB4BNSnKEdADPd8kBZKOP1ac/iTMVBA=="
+        },
+        {
+          "target_triple": "x86_64-pc-windows-msvc",
+          "download_url": "https://github.com/ophtera/agent/releases/download/v0.0.99/ophtera-agent-x86_64-pc-windows-msvc.exe",
+          "size_bytes": 14492160,
+          "sha256": "a9845b46da3fd58ddfe4a05ef70d1047e40f7596eeb024d14982665d1d541374",
+          "ed25519_signature": "wsg8bddqX1QRJwA1B/Ciy5cZdNL9ZAUwTsHyc7bXrwgXCA0ocGvxqN5fEkXTWgFriIUgdRhoPeMf/m95HHQeAQ=="
+        },
+        {
+          "target_triple": "aarch64-apple-darwin",
+          "download_url": "https://github.com/ophtera/agent/releases/download/v0.0.99/ophtera-agent-aarch64-apple-darwin",
+          "size_bytes": 15688208,
+          "sha256": "92e7bd07536d8dc5a5d0af141ec6adda5320eebd4d0311dcf8d3a5954dd48de6",
+          "ed25519_signature": "3eWlhqgvBR9BmKG5nagbMkavO9ctRNXOF2yO4yNy1f0c86YOnCClRemPMBRGlEZWKJdNsGE9fRDPMKmWr7uNDQ=="
+        },
+        {
+          "target_triple": "x86_64-apple-darwin",
+          "download_url": "https://github.com/ophtera/agent/releases/download/v0.0.99/ophtera-agent-x86_64-apple-darwin",
+          "size_bytes": 17009528,
+          "sha256": "3a077662729e65807439345f2373a33f9adad903f226acf7d0b21f23de7dcf39",
+          "ed25519_signature": "bmdHtG43kUyzcEiako3lX/wK+hb313ZmNfxJ2bxtCeXdQPHYooZRXGcal47gubuK295cIkRvBQwopErB8gV7AA=="
+        }
+      ]
+    }
+  ]
 }
